@@ -1,0 +1,4 @@
+*.o
+*.temp
+test
+test2
